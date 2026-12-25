@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="Bismal CM, CMA (USA) qualified finance professional focused on investment operations, portfolio reporting and quality assurance.">
+  <title>Bismal CM | Investment Operations & Portfolio QA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #f5f1e8;
+      --paper: #fffdf8;
+      --green: #173f35;
+      --green-2: #24594b;
+      --gold: #b58a43;
+      --ink: #202a26;
+      --muted: #65716b;
+      --line: #ded8ca;
+      --shadow: 0 18px 50px rgba(23, 63, 53, .09);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "Inter", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--ivory); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
+    .nav-shell { position: sticky; top: 0; z-index: 20; background: rgba(245,241,232,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(222,216,202,.8); }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { color: var(--green); font-weight: 700; letter-spacing: .08em; font-size: .88rem; white-space: nowrap; }
+    .brand span { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 25px; color: var(--muted); font-size: .82rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green); }
+    .nav-cta { border: 1px solid var(--green); border-radius: 999px; padding: 9px 15px; color: var(--green); }
+    .hero { padding: 88px 0 74px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 70px; align-items: center; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .72rem; font-weight: 700; }
+    h1, h2, h3 { font-family: var(--serif); color: var(--green); line-height: 1.15; }
+    h1 { font-size: clamp(3rem, 7vw, 5.5rem); letter-spacing: -.045em; margin: 17px 0 14px; }
+    .hero h2 { font-family: var(--sans); color: var(--green-2); font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.5; font-weight: 600; margin: 0 0 20px; }
+    .intro { color: var(--muted); max-width: 650px; font-size: 1.02rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; padding: 13px 21px; font-size: .88rem; font-weight: 700; transition: transform .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--green); color: white; box-shadow: 0 8px 22px rgba(23,63,53,.18); }
+    .btn-secondary { border: 1px solid var(--line); color: var(--green); background: rgba(255,253,248,.55); }
+    .portrait-frame { position: relative; max-width: 330px; margin-left: auto; padding: 13px; border: 1px solid var(--gold); border-radius: 170px 170px 18px 18px; background: var(--paper); box-shadow: var(--shadow); }
+    .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 155px 155px 10px 10px; background: #e8e2d5; }
+    .photo-placeholder { aspect-ratio: 4 / 5; display: grid; place-items: center; text-align: center; padding: 25px; color: var(--muted); background: #e8e2d5; border-radius: 155px 155px 10px 10px; }
+    .photo-placeholder strong { display: block; color: var(--green); font-family: var(--serif); font-size: 1.5rem; }
+    .portrait-note { position: absolute; right: -22px; bottom: 28px; background: var(--green); color: white; padding: 12px 16px; border-radius: 10px; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+    section { padding: 76px 0; }
+    .section-head { max-width: 680px; margin-bottom: 34px; }
+    .section-head h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 9px 0 12px; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .numbers { background: var(--green); color: white; padding: 32px 0; }
+    .number-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .number { border-right: 1px solid rgba(255,255,255,.2); padding: 5px 20px 5px 0; }
+    .number:last-child { border: 0; }
+    .number strong { display: block; color: #e4c58b; font-family: var(--serif); font-size: 2rem; line-height: 1.2; }
+    .number span { display: block; color: rgba(255,255,255,.78); font-size: .78rem; margin-top: 7px; }
+    .about-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 70px; }
+    .about-aside { border-left: 2px solid var(--gold); padding-left: 22px; color: var(--muted); font-size: .9rem; }
+    .about-copy { font-size: 1.03rem; color: #4d5b54; }
+    .about-copy p:first-child { margin-top: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .skill-card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 25px; box-shadow: 0 8px 26px rgba(23,63,53,.035); }
+    .skill-icon { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: #e9efe9; color: var(--green); font-weight: 700; margin-bottom: 19px; }
+    .skill-card h3 { font-size: 1.25rem; margin: 0 0 11px; }
+    .skill-card p { color: var(--muted); font-size: .87rem; margin: 0; }
+    .tools { margin-top: 28px; }
+    .tools-label { color: var(--green); font-size: .76rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 13px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { border: 1px solid #d8d1c2; background: rgba(255,253,248,.65); color: #526159; border-radius: 999px; padding: 8px 13px; font-size: .78rem; }
+    .timeline { position: relative; margin-left: 8px; padding-left: 30px; border-left: 1px solid #c9b88f; }
+    .timeline-item { position: relative; padding: 0 0 38px; }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item::before { content: ""; position: absolute; width: 11px; height: 11px; border-radius: 50%; background: var(--gold); left: -36px; top: 7px; box-shadow: 0 0 0 5px var(--ivory); }
+    .timeline-meta { color: var(--gold); font-size: .75rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+    .timeline-item h3 { margin: 7px 0 3px; font-size: 1.45rem; }
+    .timeline-role { color: var(--green-2); font-weight: 600; font-size: .9rem; }
+    .timeline-item p, .timeline-item li { color: var(--muted); font-size: .9rem; }
+    .timeline-item ul { padding-left: 18px; margin: 12px 0 0; }
+    .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .work-card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .work-top { height: 8px; background: linear-gradient(90deg, var(--green), var(--gold)); }
+    .work-body { padding: 24px; }
+    .work-index { color: var(--gold); font-size: .72rem; font-weight: 700; letter-spacing: .13em; }
+    .work-card h3 { font-size: 1.3rem; margin: 10px 0; }
+    .work-card p { color: var(--muted); font-size: .86rem; margin: 0; }
+    .work-tag { display: inline-block; margin-top: 18px; color: var(--green); background: #edf1eb; border-radius: 999px; padding: 6px 10px; font-size: .7rem; font-weight: 700; }
+    .contact { background: #eae5d9; }
+    .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .contact h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 8px 0; }
+    .contact p { color: var(--muted); margin: 0; }
+    .contact-links { display: flex; flex-direction: column; gap: 8px; font-size: .87rem; color: var(--green); font-weight: 600; }
+    footer { padding: 24px 0; color: var(--muted); font-size: .75rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+    .edit { color: #9b6e26; font-style: italic; }
+    @media (max-width: 800px) {
+      .nav-links { gap: 13px; font-size: .74rem; }
+      .hero { padding: 62px 0; }
+      .hero-grid { grid-template-columns: 1fr .65fr; gap: 28px; }
+      .portrait-frame { max-width: 250px; }
+      .about-grid { gap: 35px; }
+      .cards, .work-grid { grid-template-columns: 1fr 1fr; }
+      .number-grid { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
+      .number:nth-child(2) { border: 0; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 32px, 520px); }
+      nav { min-height: 64px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 7px; padding: 10px 0; }
+      .nav-links { width: 100%; overflow-x: auto; white-space: nowrap; padding-bottom: 2px; gap: 18px; }
+      .nav-cta { padding: 0; border: 0; }
+      .hero { padding: 48px 0 54px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+      .portrait-frame { width: 220px; margin: 0 auto; }
+      h1 { font-size: 3.3rem; }
+      section { padding: 58px 0; }
+      .number-grid { gap: 18px 12px; }
+      .number { padding-right: 8px; }
+      .number strong { font-size: 1.7rem; }
+      .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .cards, .work-grid { grid-template-columns: 1fr; }
+      .skill-card { padding: 22px; }
+      .contact-inner { align-items: flex-start; flex-direction: column; }
+      .footer-inner { flex-direction: column; gap: 5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-shell">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">BISMAL <span>CM.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Selected work</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <header class="hero wrap" id="home">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">Finance · Investment Operations · Portfolio QA</div>
+          <h1>Bismal CM</h1>
+          <h2>CMA (USA) Qualified · Investment Operations &amp; Portfolio Quality Assurance</h2>
+          <p class="intro">I work across portfolio reporting and investment operations in a global asset management environment, with a focus on report quality, investment data validation and exception investigation across UK and US markets.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:bismalcm@gmail.com">Get in touch <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/bismal-cm" target="_blank" rel="noopener">LinkedIn profile</a>
+          </div>
+        </div>
+        <div class="portrait-frame">
+          <img class="portrait" src="data:image/jpeg;base64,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" alt="Portrait of Bismal CM">
+          <div class="portrait-note">CMA · USA</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="numbers">
+      <div class="wrap number-grid">
+        <div class="number"><strong>2024</strong><span>CMA (USA) qualification</span></div>
+        <div class="number"><strong>2025</strong><span>Joined UST · November</span></div>
+        <div class="number"><strong>UK &amp; US</strong><span>Markets supported</span></div>
+        <div class="number"><strong>3</strong><span>Core platforms: Aladdin, VRS &amp; Excel</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="section-head">
+          <div class="eyebrow">A little about me</div>
+          <h2>Grounded in finance. Focused on accuracy.</h2>
+          <div class="about-aside">Based in Kochi, Kerala, India<br>Languages: English, Malayalam and Hindi</div>
+        </div>
+        <div class="about-copy">
+          <p>I am a CMA (USA) qualified finance professional with a Bachelor of Commerce in Computer Applications and experience supporting portfolio service operations.</p>
+          <p>My work includes quality-checking portfolio reports, reviewing investment information across systems, investigating exceptions and coordinating with relevant teams to support accurate and timely reporting. I use BlackRock Aladdin and Vermilion Reporting Suite (VRS) as part of these workflows.</p>
+          <p>My professional interests include investment management, portfolio analytics, risk management, financial markets and analytical finance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise" style="background: rgba(255,253,248,.55)">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Capabilities</div>
+          <h2>What I do</h2>
+          <p>Core areas of experience and knowledge drawn from my finance and investment operations background.</p>
+        </div>
+        <div class="cards">
+          <article class="skill-card">
+            <div class="skill-icon">01</div>
+            <h3>Investment Operations</h3>
+            <p>Portfolio reporting, quality assurance, portfolio validation, investment data review, exception management and portfolio controls.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">02</div>
+            <h3>Exception Analysis</h3>
+            <p>Review of pricing variances, security setup issues and investment data discrepancies, with root-cause analysis and issue escalation.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">03</div>
+            <h3>Finance &amp; Markets</h3>
+            <p>Management and financial accounting, reporting fundamentals, reconciliation concepts, and working knowledge of equities, fixed income, ETFs and mutual funds.</p>
+          </article>
+        </div>
+        <div class="tools">
+          <div class="tools-label">Platforms &amp; tools</div>
+          <div class="chips">
+            <span class="chip">BlackRock Aladdin</span><span class="chip">Vermilion Reporting Suite (VRS)</span>
+            <span class="chip">Microsoft Excel</span><span class="chip">Power BI</span><span class="chip">SAP S/4HANA FICO</span>
+            <span class="chip">Microsoft Office</span><span class="chip">Tally Prime</span><span class="chip">QuickBooks</span>
+            <span class="chip">Zoho Books</span><span class="chip">Peachtree Accounting</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Career</div>
+          <h2>Experience</h2>
+          <p>Professional experience as listed in my CV.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-meta">November 2025 – Present · Kochi, India</div>
+            <h3>UST</h3>
+            <div class="timeline-role">Associate I – BPM · Portfolio Service Operations / Portfolio QA</div>
+            <ul>
+              <li>Support Portfolio Performance and Portfolio Service Operations across UK and US markets.</li>
+              <li>Perform quality checks on portfolio reports for accuracy, completeness and consistency before client delivery.</li>
+              <li>Investigate portfolio alerts and exceptions involving holdings, cash balances, accruals, valuation-related data, pricing variances and security setup issues.</li>
+              <li>Compare portfolio information across systems and reporting outputs to identify discrepancies.</li>
+              <li>Use BlackRock Aladdin and Vermilion Reporting Suite (VRS) to support portfolio review, reporting and publication workflows.</li>
+              <li>Coordinate with operations teams and stakeholders, follow internal controls and complete deliverables within defined SLAs.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" style="background: rgba(255,253,248,.55)">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Representative work</div>
+          <h2>Selected work</h2>
+          <p>Three anonymised examples of responsibilities described in my CV. These are not named client projects.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-top"></div>
+            <div class="work-body">
+              <div class="work-index">EXAMPLE 01</div>
+              <h3>Portfolio report quality assurance</h3>
+              <p>Reviewed portfolio reports before client delivery, checking information for accuracy, completeness and consistency against internal quality standards.</p>
+              <span class="work-tag">Reporting · Quality control</span>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-top"></div>
+            <div class="work-body">
+              <div class="work-index">EXAMPLE 02</div>
+              <h3>Investment data exception review</h3>
+              <p>Investigated portfolio exceptions linked to pricing variances, security setup and investment data discrepancies; coordinated with relevant teams on status and resolution.</p>
+              <span class="work-tag">Validation · Exception analysis</span>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-top"></div>
+            <div class="work-body">
+              <div class="work-index">EXAMPLE 03</div>
+              <h3>Portfolio reporting workflow</h3>
+              <p>Supported preparation and publication of portfolio reports through VRS, using portfolio information reviewed in Aladdin and working within defined service requirements.</p>
+              <span class="work-tag">Aladdin · VRS · Delivery</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2>Let’s connect.</h2>
+          <p>For professional conversations and opportunities.</p>
+          <div class="actions"><a class="btn btn-primary" href="mailto:bismalcm@gmail.com">Get in touch ↗</a></div>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:bismalcm@gmail.com">bismalcm@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bismal-cm" target="_blank" rel="noopener">linkedin.com/in/bismal-cm ↗</a>
+          <span>Kochi, Kerala, India</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Bismal CM</span>
+      <span>Investment Operations · Portfolio Quality Assurance</span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
